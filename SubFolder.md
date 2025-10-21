@@ -1,0 +1,1 @@
+This is a nested folder inside the home directory.
